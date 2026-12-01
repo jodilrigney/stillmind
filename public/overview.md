@@ -1,10 +1,16 @@
 # StillMind — complete visual tour
 
-This page is the **whole StillMind app as pictures and words**. ChatGPT cannot click the live JavaScript app. It can open this page and look at the screenshot files.
+This page is the **whole StillMind app as pictures and words**. ChatGPT cannot click the live JavaScript app, and it usually **cannot open picture links**.
+
+**Best ways to share with ChatGPT:**
+1. Upload https://jodilrigney.github.io/stillmind/screenshots/all-screens.jpg (or the zip of every screen) into the chat
+2. Or paste the text file: https://jodilrigney.github.io/stillmind/chatgpt-paste.txt
 
 **Live interactive app (needs a browser):** https://jodilrigney.github.io/stillmind/
 
 **This visual tour:** https://jodilrigney.github.io/stillmind/overview.html
+
+**Zip of every screen:** https://jodilrigney.github.io/stillmind/stillmind-screens.zip
 
 StillMind is a privacy-first mental-health calm space. Health data stays on the device. Nothing is uploaded to a server. “Google” in the app is only a local label so one phone can remember you.
 

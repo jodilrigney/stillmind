@@ -2,12 +2,19 @@
 
 **Live app (open in a browser):** https://jodilrigney.github.io/stillmind/
 
-**For ChatGPT to see the whole app, share this visual tour:**
+## Sharing with ChatGPT
 
-https://jodilrigney.github.io/stillmind/overview.html
+ChatGPT cannot click the live JavaScript app, and it usually **cannot open picture links**.
 
-or the GitHub page with pictures:
+Use one of these:
 
-https://github.com/jodilrigney/stillmind/blob/main/public/overview.md
+1. **Upload pictures (best for seeing the UI)**  
+   Download https://jodilrigney.github.io/stillmind/stillmind-screens.zip  
+   or the single collage https://jodilrigney.github.io/stillmind/screenshots/all-screens.jpg  
+   then upload the file(s) into the ChatGPT chat.
 
-The live site is a JavaScript app. Language models cannot click it or see the pictures it draws on screen. The overview is every screen as screenshot files plus words. Uploading those pictures into ChatGPT is the most reliable way for it to see them.
+2. **Paste words (works even when vision fails)**  
+   Open https://jodilrigney.github.io/stillmind/chatgpt-paste.txt  
+   copy everything, paste into ChatGPT.
+
+3. Human-readable tour with captions: https://jodilrigney.github.io/stillmind/overview.html

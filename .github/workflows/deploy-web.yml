@@ -33,6 +33,8 @@ jobs:
           cp dist/index.html dist/404.html
           cp public/overview.html dist/overview.html
           cp public/overview.md dist/overview.md
+          cp public/chatgpt-paste.txt dist/chatgpt-paste.txt
+          cp public/stillmind-screens.zip dist/stillmind-screens.zip
           mkdir -p dist/screenshots
           cp public/screenshots/* dist/screenshots/
           touch dist/.nojekyll

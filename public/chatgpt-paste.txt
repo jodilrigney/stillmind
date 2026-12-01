@@ -1,0 +1,70 @@
+Please read this. It is the whole StillMind app described in words, because you cannot open image links or the live JavaScript app.
+
+StillMind is a privacy-first calm space. Health data stays on the device. Nothing is uploaded. Not therapy or emergency care. Live browser app for humans only: https://jodilrigney.github.io/stillmind/
+
+OPENING
+Beach photo background. Mark STILL. Badge: 100% on-device & private. Headline: Your calm space. Whenever you need it. Buttons: Continue with Google, Continue without an account. Copy says Google is only a local label so the phone can remember you; health data never leaves StillMind.
+
+HOME / CALMKIT
+Question: What do you need right now?
+S Still-mind — Tapping to settle a wired body and mind
+T Tri-Calm — Hold both sides when you feel split
+I Inhale — Slow the breath when you feel tight or anxious
+L Lighten — Track a light to unhook a looping mind
+L Land — Use your senses when you feel far from your body
+Daily affirmation. Optional gratitude box kept on device. Tabs: CalmKit, Meditate, Track, Tools, Health.
+
+STILL-MIND (RESET)
+Bilateral haptic tapping: illustrated figure, glowing points move left then right at the collarbone. Controls for speed and music. Button: Tap here when done.
+Also has EFT Tapping Guide: Step 1 of 9 Side of hand, illustrated figure, voice and music sliders.
+
+TRI-CALM
+Wide still-water photo. Hold left and right of the water to ripple, feel, and sing. Controls: Music, Still/Ember, Vol, Rhythm (Slow/Gentle/Flowing), Dyad notes, Haptics, Feel.
+
+INHALE
+Sunrise ocean. Breathing circle (Inhale / Hold / Exhale). Patterns: 4-4-4-4 Box and 4-7-8. Optional music library with tones like 528 Hz.
+
+LIGHTEN (NOT EMDR)
+Dark forest river at dusk. One warm yellow firefly glow. Follow with the eyes. Head still. From here you can open Simple EMDR.
+
+SIMPLE EMDR (INSIDE LIGHTEN)
+Dark screen. One pale green tracking light on a horizontal line. Starts paused. Default Slow ~8 one-way sweeps per minute (~7 seconds to cross). Start / Pause / Stop. Speed slider. Sets 24 / 30 / 40 / Free. Optional tones, vibration, colors, fullscreen. Tap the dark screen to pause or resume. Drag the light along the line to where a feeling showed up. Guidance: If something comes up, pause. Feel it. Then let it go. Keep breathing naturally. No need to change it. When paused: It's okay to pause. Slide the light to where you felt it. Then let it go. Not EMDR therapy with a clinician.
+
+LAND
+Window overlooking water. Modes: 5-4-3-2-1, Body anchor, Tiny spark, Hold. Example step: 5 SEE — Look around and name five things you can see. Hold lets you name what feels heavy, kept on device.
+
+MEDITATE
+Guided nature meditations: Anxiety relief, Grounding, Sleep support, Stress reduction. Music and calm voice can play together.
+Sleep support example: timer, line “Lie still. Let the bed hold you. You do not have to fall asleep.” Music Calm or Night, voice on, volume sliders.
+
+TRACK
+StillMind check-in. Mood slider (example: 3 — Okay). Symptom tracker. Hours of sleep. Notes. Saved on this device only. Link to weekly report / doctor notes.
+
+TOOLS
+CBT Thought Record, CPT stuck points, TIST grounding, Brain Health guide, Grounding & body anchor, Feelings wheel, Daily gratitude, Sleep support.
+
+CBT THOUGHT RECORD
+Fields: Situation, Emotions felt, Automatic thoughts, Thinking pattern, Evidence for, Evidence against, Balanced perspective, How do you feel now.
+
+CPT STUCK POINTS
+Themes: Safety, Trust, Power/control, Esteem, Intimacy. Situation, stuck-point belief, emotions. Best used with a trained clinician. No trauma details required.
+
+TIST
+Present-focused parts practice. Step 1 Arrive in the present: Name today's date, Notice 3 neutral objects, Feel the chair or floor, Listen for a nearby sound. Notice protective responses without revisiting the story.
+
+FEELINGS WHEEL
+Word chips by Joy, Sadness, Fear, Anger, Surprise, Disgust. Vocabulary, not a diagnosis.
+
+BRAIN HEALTH
+Food, nutrients, herbs. Search and filters. Mediterranean-style pattern and other cards with sources, evidence, and safety cautions. Not a treatment plan.
+
+HEALTH & SAFETY
+Canada / United States. Immediate support: Call 988, Text 988, Call 911. Add provider or safety contact. My steadying plan. Details stay on device.
+
+SHARE / DOCTOR NOTES
+Questions for your doctor, symptom/medication updates, concerns or progress. On-device weekly summary you can save as a text file. StillMind does not upload it.
+
+PRIVACY
+On-device storage. No health-data upload. Local “Google” label is not cloud sync of clinical data.
+
+Please tell me what you notice about the whole app, especially Simple EMDR vs Lighten, and anything that feels unclear or unsafe.
